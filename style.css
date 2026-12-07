@@ -4,13 +4,14 @@
    ========================================================================== */
 
 :root {
-  --bg: #fbfaf8;
-  --ink: #1b1b1a;
-  --ink-soft: #2e2c29;
-  --muted: #5f5d58;
-  --rule: #e3e0d9;
-  --accent: #9a3412;
-  --accent-soft: #fdf2ec;
+  --bg: #fbfcfd;
+  --ink: #10141b;
+  --ink-soft: #262c36;
+  --muted: #555f6e;
+  --rule: #e2e5ea;
+  --accent: #1c3c70;
+  --accent-soft: #e9eef8;
+  --accent-strong: #152e55;
   --panel: #ffffff;
 
   --shell: 1120px;
@@ -486,7 +487,7 @@ main section > h2 {
 }
 
 .venue-pending {
-  background-color: #f1efea;
+  background-color: var(--rule);
   color: var(--muted);
 }
 
@@ -578,7 +579,7 @@ footer p {
 }
 
 .back-to-top:hover {
-  background-color: #7c2a0e;
+  background-color: var(--accent-strong);
 }
 
 /* ------------------------------------------------------------ responsive */
